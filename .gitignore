@@ -1,0 +1,12 @@
+node_modules/
+# La base guarda tokens: nunca al repo.
+*.db
+*.db-*
+data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+credentials*.json
